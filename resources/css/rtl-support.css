@@ -1,0 +1,103 @@
+/* RTL Support for Arabic - More specific selectors */
+[dir="rtl"] * {
+    direction: rtl !important;
+}
+
+[dir="rtl"] .text-left {
+    text-align: right !important;
+}
+
+[dir="rtl"] .text-right {
+    text-align: left !important;
+}
+
+[dir="rtl"] .ml-8 {
+    margin-left: 0 !important;
+    margin-right: 2rem !important;
+}
+
+[dir="rtl"] .ml-7 {
+    margin-left: 0 !important;
+    margin-right: 1.75rem !important;
+}
+
+[dir="rtl"] .ml-2 {
+    margin-left: 0 !important;
+    margin-right: 0.5rem !important;
+}
+
+[dir="rtl"] .border-l-2 {
+    border-left: none !important;
+    border-right: 2px solid !important;
+}
+
+[dir="rtl"] .border-l-3 {
+    border-left: none !important;
+    border-right: 3px solid !important;
+}
+
+[dir="rtl"] .pl-8 {
+    padding-left: 0 !important;
+    padding-right: 2rem !important;
+}
+
+[dir="rtl"] .pl-3 {
+    padding-left: 0 !important;
+    padding-right: 0.75rem !important;
+}
+
+[dir="rtl"] .space-x-3 > * + * {
+    margin-left: 0 !important;
+    margin-right: 0.75rem !important;
+}
+
+[dir="rtl"] .space-x-1\.5 > * + * {
+    margin-left: 0 !important;
+    margin-right: 0.375rem !important;
+}
+
+[dir="rtl"] .gap-2 {
+    gap: 0.5rem !important;
+}
+
+[dir="rtl"] .gap-3 {
+    gap: 0.75rem !important;
+}
+
+[dir="rtl"] .gap-1\.5 {
+    gap: 0.375rem !important;
+}
+
+[dir="rtl"] .justify-between {
+    justify-content: space-between !important;
+}
+
+[dir="rtl"] .items-center {
+    align-items: center !important;
+}
+
+[dir="rtl"] .flex-1 {
+    flex: 1 1 0% !important;
+}
+
+[dir="rtl"] .flex-shrink-0 {
+    flex-shrink: 0 !important;
+}
+
+/* Force RTL for all text elements */
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6,
+[dir="rtl"] p, [dir="rtl"] span, [dir="rtl"] div, [dir="rtl"] label {
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* RTL for form elements */
+[dir="rtl"] input, [dir="rtl"] textarea, [dir="rtl"] select {
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* Additional form-builder RTL overrides */
+[dir="rtl"] .field-label-truncate {
+    text-align: right;
+}

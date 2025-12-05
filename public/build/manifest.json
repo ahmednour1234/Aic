@@ -1,0 +1,23 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-Cu9D4-zI.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/filament/admin/theme.css": {
+    "file": "assets/theme-Boq4tIYg.css",
+    "src": "resources/css/filament/admin/theme.css",
+    "isEntry": true
+  },
+  "resources/css/form-builder.css": {
+    "file": "assets/form-builder-Cr9FsnHL.css",
+    "src": "resources/css/form-builder.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-8lXl2T8m.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

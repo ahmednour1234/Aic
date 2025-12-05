@@ -1,0 +1,121 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": [
+        "laravel",
+        "framework"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "ext-dom": "*",
+        "ext-intl": "*",
+        "ext-libxml": "*",
+        "anhskohbo/no-captcha": "^3.5",
+        "astrotomic/laravel-translatable": "^11.14",
+        "awcodes/filament-curator": "^3.7",
+        "awcodes/filament-tiptap-editor": "^3.0",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "bezhansalleh/filament-language-switch": "^3.1",
+        "bezhansalleh/filament-shield": "^3.2",
+        "cactus-galaxy/filament-astrotomic": "^0.3.0",
+        "eightynine/filament-excel-import": "^3.0",
+        "filament/actions": "^3.2",
+        "filament/filament": "^3.2",
+        "filament/forms": "^3.2",
+        "filament/infolists": "^3.2",
+        "filament/notifications": "^3.2",
+        "filament/spatie-laravel-settings-plugin": "^3.2",
+        "filament/spatie-laravel-translatable-plugin": "^3.2",
+        "filament/tables": "^3.2",
+        "filament/widgets": "^3.2",
+        "free2one/laravel-php-accessor": "~0.4.0",
+        "free2one/php-accessor": "^0.5.2",
+        "genealabs/laravel-model-caching": "^12.0",
+        "guzzlehttp/guzzle": "^7.2",
+        "irazasyed/larasupport": "^1.1",
+        "kenepa/translation-manager": "^4.0",
+        "konnco/filament-import": "^1.6",
+        "laravel/framework": "^10.10",
+        "laravel/octane": "^2.12",
+        "laravel/sanctum": "^3.3",
+        "laravel/tinker": "^2.8",
+        "maatwebsite/excel": "^3.1",
+        "misterspelik/laravel-pdf": "^2.2",
+        "mohamedsabil83/filament-forms-tinyeditor": "^2.2",
+        "monarobase/country-list": "^3.5",
+        "mpdf/mpdf": "^8.2",
+        "omaralalwi/gpdf": "^1.0",
+        "owen-it/laravel-auditing": "^13.6",
+        "propaganistas/laravel-phone": "^5.3",
+        "psr/simple-cache": "^2.0",
+        "pxlrbt/filament-excel": "^2.3",
+        "saade/filament-adjacency-list": "^3.2",
+        "saade/filament-laravel-log": "^3.0",
+        "shetabit/visitor": "^4.2",
+        "spatie/laravel-permission": "^6.3",
+        "spatie/laravel-searchable": "^1.11",
+        "spatie/laravel-settings": "^3.2",
+        "spiral/roadrunner-cli": "^2.6.0",
+        "spiral/roadrunner-http": "^3.3.0",
+        "staudenmeir/laravel-adjacency-list": "^1.20",
+        "tecnickcom/tcpdf": "^6.10",
+        "tymon/jwt-auth": "^2.2"
+    },
+    "require-dev": {
+        "barryvdh/laravel-debugbar": "^3.16",
+        "barryvdh/laravel-ide-helper": "^2.13",
+        "fakerphp/faker": "^1.9.1",
+        "laravel/pint": "^1.0",
+        "laravel/sail": "^1.18",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^7.0",
+        "phpunit/phpunit": "^10.1",
+        "spatie/laravel-ignition": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi",
+            "@php artisan filament:upgrade"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

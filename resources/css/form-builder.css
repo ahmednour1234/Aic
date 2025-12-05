@@ -1,0 +1,110 @@
+/* Filament Form Builder Styles */
+.form-builder-wrapper {
+    font-family: inherit; /* Use Filament's font family */
+}
+
+/* Drag and Drop Visual Feedback */
+.drag-over {
+    border-color: rgb(var(--primary-500)) !important;
+    background-color: rgb(var(--primary-50)) !important;
+    transform: scale(1.01);
+    transition: all 0.2s ease;
+}
+
+.dark .drag-over {
+    background-color: rgb(var(--primary-900) / 0.2) !important;
+}
+
+.drag-active {
+    opacity: 0.6;
+    transform: rotate(2deg);
+    transition: all 0.2s ease;
+}
+
+/* Field Palette Items */
+.field-palette-item {
+    transition: all 0.2s ease;
+    cursor: grab;
+}
+
+.field-palette-item:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.field-palette-item:active {
+    cursor: grabbing;
+    transform: scale(0.98);
+}
+
+/* Section and Field Cards */
+.section-card {
+    transition: all 0.2s ease;
+}
+
+.section-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.field-card {
+    transition: all 0.2s ease;
+}
+
+.field-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Dark mode adjustments */
+.dark .field-palette-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dark .section-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.dark .field-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .field-palette-item,
+    .section-card,
+    .field-card {
+        transition: none;
+    }
+    
+    .drag-over,
+    .drag-active {
+        transform: none;
+    }
+}
+
+/* Focus states for accessibility */
+.field-palette-item:focus,
+.section-card:focus,
+.field-card:focus {
+    outline: 2px solid rgb(var(--primary-500));
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .field-palette-item,
+    .section-card,
+    .field-card {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Form Builder Specific Styles */
+
+.field-label-truncate {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
